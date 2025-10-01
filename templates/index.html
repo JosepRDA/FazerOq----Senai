@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FazerOq?</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <!-- Coluna esquerda: Formulário -->
+    <div class="task-form">
+      <h2>Adicionar Tarefa</h2>
+      <input type="text" id="taskInput" placeholder="Digite o nome da tarefa" />
+      <label for="priorityButton">Prioridade:</label>
+      <select id="priorityButton">
+        <option value="1">Baixa</option>
+        <option value="2">Média</option>
+        <option value="3">Alta</option>
+        <option value="4">Crítica</option>
+      </select>
+      <button id="addTaskButton">Adicionar Tarefa</button>
+    </div>
+
+    <!-- Coluna direita: Lista -->
+    <div class="task-list">
+      <h2>Lista de Tarefas</h2>
+      <div id="taskList"></div>
+    </div>
+  </div>
+
+  <!-- User Stories -->
+  <div class="user-stories">
+    <h2>Histórias de Usuário</h2>
+    <div class="story-box">
+      <h3>Como empreendedor</h3>
+      <p>Eu quero ver todas as tarefas do meu dia em uma lista clara e ordenada por horário, para ter uma visão geral da minha rotina.</p>
+    </div>
+    <div class="story-box">
+      <h3>Como cliente</h3>
+      <p>Eu quero marcar tarefas como concluídas, para acompanhá-las e sentir progresso ao longo do dia e saber o que já foi feito e o que não foi.</p>
+    </div>
+    <div class="story-box">
+      <h3>Como empreendedor</h3>
+      <p>Eu quero visualizar minhas tarefas em um calendário semanal ou mensal, para planejar melhor meu tempo e compromissos futuros.</p>
+    </div>
+    <div class="story-box">
+      <h3>Como cliente</h3>
+      <p>Eu quero criar tarefas que se repitam diariamente ou semanalmente, para não precisar cadastrar manualmente as mesmas tarefas várias vezes.</p>
+    </div>
+    <div class="story-box">
+      <h3>Como empresário</h3>
+      <p>Eu quero receber notificações antes do horário das tarefas, para não esquecer meus compromissos de maior prioridade.</p>
+    </div>
+  </div>
+
+
+  <!-- Script TypeScript compilado -->
+  <script type="module" src="../dist/script.js"></script>
+</body>
+</html>

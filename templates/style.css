@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #222; /* cinza escuro */
+  color: #eee;
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Formulário (esquerda) */
+.task-form {
+  flex: 1;
+  background: rgb(166, 142, 240); /* lilás */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+  color: #222; /* texto escuro para contraste */
+}
+
+.task-form input[type="text"],
+.task-form select,
+.task-form button {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #222;
+  caret-color: rgb(0, 0, 0);
+}
+
+.task-form input::placeholder {
+  color: rgb(0, 0, 0);
+  opacity: 1;
+}
+
+.task-form button {
+  background-color: #fff;
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-weight: bold;
+}
+
+.task-form button:hover {
+  background-color: rgb(140, 120, 220);
+  color: #fff;
+}
+
+#taskList {
+  height: 172px; 
+  overflow-y: auto;
+}
+
+/* Lista (direita) */
+.task-list {
+  flex: 2;
+  min-height: 0; /* importante para flexbox */
+  background: rgb(43, 192, 232);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+  color: #fff;
+}
+
+
+/* Tarefa individual */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255, 255, 255, 0.15);
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.task-checkbox {
+  transform: scale(1.2);
+  cursor: pointer;
+  accent-color: #fff;
+}
+
+.delete-btn {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.delete-btn:hover {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.task-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.user-stories {
+  margin: 40px 20px;
+}
+
+.user-stories h2 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.story-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 5px solid rgb(43, 192, 232);
+  padding: 15px 20px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.4);
+}
+
+.story-box h3 {
+  margin: 0 0 8px;
+  color: rgb(255, 255, 255);
+  font-size: 1.1rem;
+}
+
+.story-box p {
+  margin: 0;
+  color: #ddd;
+  line-height: 1.4;
+}
